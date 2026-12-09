@@ -1,4 +1,4 @@
-#First public release of ownTune 🎵
+# First public release of ownTune 🎵
 
 No Ads * No AI * No internet needed * No registration * No monthly fees
 
